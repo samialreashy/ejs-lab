@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title><%=restInfo.name%></title>
+</head>
+<body>
+    <%- include('./partials/nav') %>
+   
+
+  <h1>Home Page</h1>
+  <%if (restInfo.isOpen){%>
+    <p>the rest is open </p>
+
+ <% } else { %>
+    <p>the rest is closed</p>
+<%}%>
+ 
+<p> <%=restInfo.name%></p>
+<p>The rest addr is  <%=restInfo.address%></p>
+<p>The phone number is  <%=restInfo.phone%></p>
+
+</body>
+</html>
